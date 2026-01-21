@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="player">
+
+
+    <div class="cover">
+        <img id="cover" src="background.jpg" alt="Album Art">
+    </div>
+
+    <h2 id="title">Despacito</h2>
+    <p id="artist">Luis Fonsi, Daddy Yankee</p>
+
+    <input type="range" id="progress" value="0">
+
+    <div class="controls">
+        <button id="prev">⏮</button>
+        <button id="play">▶</button>
+        <button id="next">⏭</button>
+    </div>
+
+    <audio id="audio"></audio>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

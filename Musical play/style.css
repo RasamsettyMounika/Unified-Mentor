@@ -1,0 +1,103 @@
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Background image */
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.35),
+            rgba(0,0,0,0.35)
+        ),
+        url("background.jpg") no-repeat center / cover;
+
+    font-family: Arial, sans-serif;
+}
+
+/* Glass effect card */
+.player {
+    width: 300px;
+ 
+
+    /* Glass transparency */
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.28),
+        rgba(255,255,255,0.08)
+    );
+
+    /* Strong blur for moving background */
+    backdrop-filter: blur(18px) saturate(200%);
+    -webkit-backdrop-filter: blur(18px) saturate(200%);
+
+    border-radius: 30px;
+    padding: 20px;
+    text-align: center;
+
+    /* Glass border highlight */
+    border: 1px solid rgba(245, 13, 13, 0.35);
+
+    /* Outer depth */
+    box-shadow:
+        0 25px 45px rgba(0,0,0,0.45),
+        inset 0 1px 1px rgba(188, 6, 6, 0.3);
+}
+
+
+
+
+.cover img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 15px 0;
+    transition: transform 0.3s;
+}
+
+.cover.playing img {
+    animation: spin 5s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+h2 {
+    margin: 5px 0;
+}
+
+p {
+    color: #555;
+    font-size: 14px;
+}
+
+input[type="range"] {
+    width: 100%;
+    margin: 15px 0;
+    accent-color: #ff4d6d;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.controls button {
+    border: none;
+    background: #fff;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+#play {
+    background: #ff4d6d;
+    color: white;
+}
