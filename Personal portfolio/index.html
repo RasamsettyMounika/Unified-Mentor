@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mounika Rasamsetty | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2 class="logo">Mounika</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home -->
+    <section id="home" class="home">
+        <h1>Hi, I'm <span>Mounika Rasamsetty</span></h1>
+        <p>Frontend Developer | AI & ML Enthusiast</p>
+        <button onclick="scrollToContact()">Contact Me</button>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a B.Tech student specializing in Artificial Intelligence and Machine Learning.
+            I have strong interest in frontend development, problem solving, and creating
+            user-friendly web applications. I aim to continuously improve my technical
+            skills and contribute effectively to real-world projects.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills-container">
+            <div class="skill">HTML5</div>
+            <div class="skill">CSS3</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Bootstrap</div>
+            <div class="skill">React (Basics)</div>
+            <div class="skill">Python</div>
+            <div class="skill">Machine Learning</div>
+            <div class="skill">Data Analysis</div>
+            <div class="skill">Decision Trees</div>
+            <div class="skill">Git & GitHub</div>
+            <div class="skill">SQL (Basics)</div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project-card">
+            <h3>Tic Tac Toe Game</h3>
+            <p>
+                A browser-based interactive game developed using HTML, CSS, and JavaScript.
+                Includes turn-based logic and win condition checking.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>To-Do List Application</h3>
+            <p>
+                A task management web app that allows users to add, edit, delete,
+                and mark tasks as completed.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Lung Cancer Stage Prediction</h3>
+            <p>
+                Machine learning project using Decision Tree algorithm to classify
+                lung cancer stages based on clinical features.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Information</h2>
+
+        <div class="contact-info">
+            <p><strong>📞 Phone:</strong> 8341964577</p>
+            <p><strong>📧 Email:</strong> mounirasamsetty0@gmail.com</p>
+        </div>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Mounika Rasamsetty | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
